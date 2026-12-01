@@ -1,0 +1,8 @@
+{
+  "name": "Valejo Burguer Links",
+  "description": "Árvore de links da hamburgueria Valejo Burguer",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
